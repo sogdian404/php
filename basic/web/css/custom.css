@@ -1,0 +1,96 @@
+:root{
+    --bg: #fffaf6;
+    --card: #ffffff;
+    --muted: #6b6b6b;
+    --accent: #b33a3a;
+    --accent-dark: #8a2b2b;
+    --shadow: rgba(20,20,20,0.06);
+}
+
+html,body{
+    height:100%;
+    background: linear-gradient(180deg, #fffaf6 0%, #fffefc 100%);
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    color: #222;
+}
+
+.hero{
+    padding: 3.5rem 1rem;
+    border-radius: 12px;
+    margin: 1.5rem auto;
+    max-width: 1100px;
+    background: transparent;
+}
+.hero-title{
+    font-weight:700;
+    color: var(--accent-dark);
+    letter-spacing: -0.5px;
+}
+
+.product-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto 3rem;
+    padding: 0 15px;
+}
+
+.product-card{
+    background: var(--card);
+    border-radius: 10px;
+    padding: 14px;
+    box-shadow: 0 6px 18px var(--shadow);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    transition: transform .18s ease, box-shadow .18s ease;
+}
+.product-card:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 14px 28px rgba(20,20,20,0.12);
+}
+
+.product-image{
+    width: 100%;
+    max-width: 320px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.product-name{font-size:1.15rem;font-weight:600;margin:6px 0}
+.product-category{color:var(--muted);font-size:.9rem;margin-bottom:6px}
+.product-price{font-weight:700;color:var(--accent);margin-bottom:6px}
+.product-stock{color:var(--muted);font-size:.85rem}
+
+.btn-order{
+    display:inline-block;
+    margin-top:10px;
+    padding:12px 20px;
+    border-radius:8px;
+    background:var(--accent);
+    color:#fff;
+    text-decoration:none;
+    min-width:180px;
+    transition:background .12s ease, transform .12s ease;
+}
+.btn-order:hover{background:var(--accent-dark);transform:translateY(-2px)}
+
+@media (max-width:600px){
+    .hero{padding:1.5rem}
+    .product-image{height:180px}
+}
+.btn-success
+{
+    color: white; 
+    padding: 10px 20px; 
+    border-radius: 5px; 
+    text-decoration: none; 
+} 
+.btn-success:hover { background-color: #218838;
+}
+/* small helpers */
+.muted{color:var(--muted)}
